@@ -1,0 +1,15 @@
+*
+!app.py
+!core_http.py
+!engine.py
+!analytics.py
+!store.py
+!review.py
+!runtime.py
+!web_assets.py
+!requirements.txt
+!vercel.json
+!static/
+!static/index.html
+!static/app.js
+!static/style.css

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SPK UPT PTKK | Evaluasi Peserta Pelatihan</title><link rel="stylesheet" href="/style.css?v=6.0-ui6-drill"><script src="/app.js?v=6.0-ui6-drill" defer></script></head>
+<body>
+<div id="requestProgress" class="request-progress" role="status" aria-label="Permintaan sedang diproses" hidden></div>
+<a class="skip" href="#content">Lewati ke isi halaman</a>
+<aside id="sidebar" aria-label="Navigasi utama" tabindex="-1">
+  <div class="brand"><div class="mark" aria-hidden="true">SPK</div><div><b>UPT PTKK</b><small>Evaluasi peserta pelatihan</small></div><button id="sidebarClose" class="sidebar-close" type="button" aria-label="Tutup menu" title="Tutup menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m15 6-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  <div class="navlabel">DATA PELATIHAN</div>
+  <nav id="nav" aria-label="Menu aplikasi">
+    <button data-page="dashboard">Ringkasan</button><button data-page="data">Data peserta</button><button data-page="criteria">Kriteria penilaian</button>
+    <span class="navlabel">PENGAMBILAN KEPUTUSAN</span>
+    <button data-page="ahp">Pembobotan AHP</button><button data-page="saw">Pemeringkatan SAW</button><button data-page="evaluation">Evaluasi keputusan</button>
+    <span class="navlabel">ADMINISTRASI</span><button data-page="review">Verifikasi perhitungan</button><button data-page="audit">Validasi & ekspor</button>
+  </nav><div class="asidefoot"><strong>MTU Pasuruan · Angkatan 2</strong><small>9–14 November 2026</small><small>Versi 6.0 · AHP–SAW</small></div>
+</aside>
+<div id="sidebarBackdrop" hidden></div>
+<main id="mainPanel"><header><div class="header-leading"><button type="button" id="sidebarToggle" class="secondary sidebar-toggle" aria-controls="sidebar" aria-expanded="true" aria-label="Sembunyikan menu" title="Sembunyikan menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M5.5 9h1M5.5 12h1M5.5 15h1" stroke-linecap="round"/></svg></button><div><span class="eyebrow">UPT PTKK / Penilaian Pelatihan</span><h1 id="title">Ringkasan</h1></div></div><div class="classpicker"><label for="classSelect">Kompetensi</label><select id="classSelect"></select></div></header><div id="notice" role="status"></div><div id="content" aria-live="polite" tabindex="-1"><div class="loading-card" role="status"><span class="loading-spinner" aria-hidden="true"></span><span>Memuat data pelatihan…</span><div class="loading-skeleton" aria-hidden="true"><i></i><i></i><i></i></div></div></div><footer>UPT PTKK · AHP–SAW · Sistem pendukung keputusan peserta pelatihan</footer></main>
+<dialog id="modal" aria-labelledby="modalTitle"><div id="modalBody"></div></dialog></body></html>

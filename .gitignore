@@ -1,0 +1,9 @@
+/data/
+/private-backup/
+/audit/
+.vercel/
+.env*
+__pycache__/
+*.sqlite*
+*.xlsx
+*.csv
